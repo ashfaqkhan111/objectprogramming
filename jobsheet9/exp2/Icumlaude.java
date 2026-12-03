@@ -1,4 +1,4 @@
-package jobsheet9.exp1.exp2;
+package jobsheet9.exp2;
 
 public interface Icumlaude {
 
