@@ -1,4 +1,4 @@
-package objectprogramming.jobsheet1.Assignmant;
+package jobsheet1.Assignment;
 
 public class Vehicle {
     String brand;

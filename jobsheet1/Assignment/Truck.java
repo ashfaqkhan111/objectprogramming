@@ -1,4 +1,4 @@
-package objectprogramming.jobsheet1.Assignmant;
+package jobsheet1.Assignment;
 
     class Truck extends Vehicle{
         int loadCapacity;
@@ -15,7 +15,7 @@ package objectprogramming.jobsheet1.Assignmant;
         void showInfo(){
             System.out.println("Truck brand : "+brand);
             System.out.println("color : "+color);
-            System.out.println("Load capisity : "+ loadCapacity);
+            System.out.println("Load capacity : "+ loadCapacity);
             System.out.println("Number of wheels : "+ numberOfWheels);
         }
     }
